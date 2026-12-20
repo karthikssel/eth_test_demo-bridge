@@ -46,13 +46,13 @@ def auth_headers(payload: str) -> dict[str, str]:
 def health():
     return {
         "status": "ok",
-        "service": "eth_test_sell_x5",
+        "service": "eth_test_demo",
         "executed_count": EXECUTED_COUNT,
         "max_trades": MAX_TRADES,
     }
 
 
-@app.post("/webhook/eth_test")
+@app.post("/webhook/eth_test_demo")
 async def webhook_eth_test(req: Request):
     global EXECUTED_COUNT
 
